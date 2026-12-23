@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://ankurjoshirj-eng.github.io/sankhya-website/sitemap.xml
